@@ -1,23 +1,23 @@
 <h1 align="center">Hi 👋, I'm ✨Nagadevi✨ here!</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">Think low-level,Code high-level</h3>
+
+<h1>💫 About Me:</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nagavalli615&label=Profile%20views&color=0e75b6&style=flat" alt="nagavalli615" /> </p>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently working on **Employee Leave management App**
+- 🔭 I’m currently working on **Experiment Manager App**
 
 - 👯 I’m looking to collaborate on **Web Applications**
   
 - 🤝 I’m looking for help with **Socialize**
 
-- 🌱 I’m currently learning **Angular**
+- 🌱 I’m currently learning **Flutter**
 
-- 💬 Ask me about **Javascript And Angular**
+- 📫 You can mail me here **vallikatta226@gmail.com**
+- view my [nagadevi_k_.pdf](https://github.com/user-attachments/files/36482404/nagadevi_k_.pdf)
 
-- 📫 How to reach me **vallikatta226@gmail.com**
-- view my [Nagadevi_resume.pdf](https://github.com/user-attachments/files/18668526/Nagadevi_resume.pdf)
-  
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/vallikatta226" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/vallikatta226" height="30" width="40" /></a>
